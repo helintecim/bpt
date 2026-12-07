@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#322f2e">
+<title>Klinik Psikolog Buse Pelin Tecim | Tuzla, İstanbul</title>
+<meta name="description" content="Çocuk ve ergen psikoterapisi, oyun terapisi, ebeveyn danışmanlığı ve MOXO dikkat testi. Tuzla, İstanbul.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--green:#e2ece4;--ink:#322f2e;--rose:#c98282;--bg:#faf9f5;--sage:#8fa394;--blush:#e8b4b4;--rd:22px;--rosed:#a35c5c;--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.7 Jost,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.2}
+h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin-bottom:.6rem}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.wrap{max-width:1140px;margin:auto;padding:0 24px}
+section{padding:96px 0}
+.lead{max-width:60ch;opacity:.85}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:99px;border:1.5px solid var(--rose);background:var(--rose);color:var(--ink);font:500 16px Jost,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.alt{background:transparent}
+.btn.alt:hover{background:var(--rose);border-color:var(--rose);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.btn .i{color:inherit;margin:0;font-size:1em}
+svg.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* header */
+#hd{position:fixed;top:0;left:0;right:0;z-index:50;transition:transform .35s}
+#hd.down{transform:translateY(-40px)}
+.top{height:40px;background:var(--ink);color:#fff;font-size:14px}
+.top .wrap{height:100%;display:flex;justify-content:center;gap:28px;align-items:center;flex-wrap:nowrap;overflow:hidden;white-space:nowrap}
+.top a{text-decoration:none;display:inline-flex;gap:7px;align-items:center}
+nav{background:rgba(250,249,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(50,47,46,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:56px;width:auto;display:block}
+.brand .nm{display:flex;flex-direction:column;line-height:1.15}
+.brand .nm b{font:500 1.3rem var(--serif)}
+.brand .nm em{font:500 11.5px Jost,sans-serif;font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--rosed);margin-top:4px}
+.menu{display:flex;align-items:center;gap:30px;list-style:none;padding:0}
+.menu a{text-decoration:none;font-size:15.5px}
+.menu a:hover{color:var(--rose)}
+.menu .btn{padding:9px 22px;font-size:15px}.menu .btn:hover{color:#fff}
+#bg{display:none;background:none;border:0;cursor:pointer;color:var(--ink);font-size:28px}
+
+/* hero */
+.hero{min-height:100svh;padding:130px 0 110px;display:grid;place-items:center;text-align:center;background:var(--green) url(bannergörsel.jpg) center bottom/cover no-repeat}
+.hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero small{display:block;font-size:.95rem;font-weight:500;letter-spacing:.2em;padding-left:.2em;color:var(--rosed);margin:0 0 18px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);line-height:1.1;margin:0 0 26px;text-wrap:balance}
+.hero p{font:italic 400 clamp(1.15rem,2vw,1.4rem)/1.6 var(--serif);max-width:34ch;margin:0 auto 38px;text-wrap:balance}
+.hero .row{justify-content:center}
+
+/* about */
+.about{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center}
+.arch{aspect-ratio:4/5;border-radius:999px 999px var(--rd) var(--rd);background:var(--green) url(bannergörsel.jpg) 8% 60%/auto 135% no-repeat;border:10px solid var(--green);outline:1px solid var(--sage);outline-offset:10px}
+.about h3{font-size:1.3rem;color:var(--rosed);margin-bottom:1rem}
+.about p{margin-bottom:1rem}.about .row{margin-top:1.8rem}
+
+/* areas */
+#alanlar,#testler{background:var(--green)}
+#testler{background:var(--bg)}
+.head{text-align:center;margin-bottom:48px}.head .lead{margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--bg);border-radius:var(--rd);padding:34px 28px;display:flex;flex-direction:column;gap:12px;border:1px solid rgba(143,163,148,.35)}
+#testler .card{background:var(--green)}
+#testler .grid{grid-template-columns:minmax(0,560px);justify-content:center}
+.ico{width:58px;height:58px;border-radius:50%;background:var(--green);color:var(--rose);display:grid;place-items:center;font-size:26px}
+#testler .ico{background:var(--bg)}
+.card h3{font-size:1.35rem}.card p{font-size:15.5px;opacity:.85;flex:1}
+.card .btn{align-self:flex-start;padding:9px 22px;font-size:15px}
+.center{display:flex;justify-content:center;margin-top:40px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:6fr 5fr;gap:48px;align-items:stretch}
+.contact iframe{width:100%;height:100%;min-height:380px;display:block;border:0;border-radius:var(--rd);filter:saturate(.8)}
+.info{display:flex;flex-direction:column;gap:18px}
+.info p{display:flex;gap:12px;align-items:flex-start}
+.info p>.i{color:var(--rosed);margin-top:5px;font-size:1.2em}
+
+/* faq */
+#sss{background:var(--green)}
+details{border-bottom:1px solid var(--sage);padding:20px 0;max-width:820px;margin:auto}
+summary{cursor:pointer;font:500 1.15rem/1.4 var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--rose);font-size:1.6rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;opacity:.88}
+
+/* footer */
+footer{background:var(--bg);padding:64px 0 28px;border-top:1px solid rgba(143,163,148,.4)}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.4fr;gap:36px}
+footer img{height:72px}
+footer h4{font:500 1.1rem var(--serif);margin-bottom:12px}
+footer ul{list-style:none;padding:0;display:grid;gap:6px;font-size:15.5px}
+footer a{text-decoration:none}footer a:hover{color:var(--rosed)}
+.fb{margin-top:40px;padding-top:20px;border-top:1px solid rgba(143,163,148,.4);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;opacity:.8}
+
+.fn{margin-top:14px;font-size:13px;line-height:1.6;opacity:.7;max-width:80ch}
+.fn a{text-decoration:underline}
+
+/* wa + modal */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.wa:hover{transform:scale(1.06)}
+svg.wa-i{width:32px;height:32px;fill:currentColor;stroke:none}
+dialog{border:0;border-radius:var(--rd);padding:0;width:min(720px,92vw);max-height:88vh;background:var(--bg);color:var(--ink);margin:auto}
+dialog::backdrop{background:rgba(50,47,46,.55)}
+.mb{padding:44px 40px 36px;position:relative}
+.mb h2{font-size:2rem}.mb h4{font:500 1.15rem var(--serif);margin:1.4rem 0 .5rem;color:var(--rosed)}
+.mb p{margin-bottom:.9rem}.mb ul{padding-left:1.2rem;columns:2;column-gap:28px;margin-bottom:1.4rem}.mb li{margin-bottom:4px;break-inside:avoid}
+.x{position:absolute;right:16px;top:12px;background:none;border:0;font-size:32px;cursor:pointer;color:var(--ink)}
+
+@media(max-width:860px){
+#bg{display:block}
+.menu{position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 0 26px;gap:16px;display:none;border-bottom:1px solid var(--sage)}
+.menu.open{display:flex}
+.top .wrap{gap:16px;font-size:13px;justify-content:flex-start}.top .hide{display:none}
+.about,.contact,.fg{grid-template-columns:1fr}
+.arch{max-width:360px;margin:0 auto}
+section{padding:72px 0}
+.mb{padding:40px 22px 28px}.mb ul{columns:1}
+}
+@media(max-width:860px){
+.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}
+.contact iframe{height:320px;min-height:0}
+}
+@media(max-width:600px){
+body{font-size:16px}
+.wrap{padding:0 18px}
+section{padding:56px 0}
+.top{height:40px}.top .wrap{gap:14px;font-size:13px}
+nav .wrap{height:64px}
+.brand{gap:10px}.brand img{height:46px}.brand .nm b{font-size:1.05rem}.brand .nm em{font-size:10px;letter-spacing:.16em;margin-top:3px}
+#bg{padding:8px;min-width:44px;min-height:44px;margin-right:-8px}
+.menu a{display:block;padding:8px 18px;font-size:16px}
+.menu li{text-align:center}
+.menu .btn{display:inline-flex;margin:0 auto}
+.hero{min-height:auto;padding:132px 0 80px}
+.hero small{font-size:.82rem;letter-spacing:.16em;margin-bottom:14px}
+.hero h1{font-size:clamp(2.3rem,11vw,3rem);margin-bottom:20px}
+.hero p{font-size:1.12rem;margin-bottom:28px}
+.hero .btn{width:100%;max-width:300px;justify-content:center}
+.head{margin-bottom:32px}
+h2{font-size:1.75rem}
+.about{gap:36px}
+.arch{max-width:270px;border-width:8px;outline-offset:8px}
+.about h3{font-size:1.15rem}
+.row{gap:12px}
+.about .row .btn,.info .row .btn{flex:1 1 100%;justify-content:center}
+.btn{padding:13px 22px}
+.card{padding:26px 22px}
+.card .btn{align-self:stretch;justify-content:center}
+.center .btn{width:100%;justify-content:center}
+.info p{font-size:16px}
+summary{font-size:1.05rem;gap:12px}
+details{padding:16px 0}
+.fg{grid-template-columns:1fr;gap:28px}
+footer{padding:48px 0 96px}
+.fb{flex-direction:column;align-items:flex-start;gap:6px}
+.wa{width:54px;height:54px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom))}
+svg.wa-i{width:30px;height:30px}
+dialog{width:calc(100vw - 20px);max-height:92vh}
+.mb{padding:44px 20px 24px}
+.mb h2{font-size:1.6rem;padding-right:28px}
+.x{right:8px;top:6px;width:44px;height:44px}
+.mb .row .btn{width:100%;justify-content:center}
+}
+@media(max-width:360px){.brand .nm b{font-size:.95rem}.brand img{height:42px}.top .wrap{font-size:12px;gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+<symbol id="teen" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.500 8 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.500 14.500c1 1.500 2 2 3.500 2s2.500-.5 3.500-2"/><path d="M9 9.500h.01M15 9.500h.01"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.800-8-10.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 8 2.500C20 15.200 12 20 12 20z"/></symbol>
+<symbol id="test" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 12l3-3 2 2 4-4"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+</defs></svg>
+
+<header id="hd">
+  <div class="top"><div class="wrap">
+    <span><svg class="i"><use href="#pin"/></svg> Tuzla, İstanbul</span>
+    <a href="tel:+905442811799"><svg class="i"><use href="#phone"/></svg> 0 544 281 17 99</a>
+    <a class="hide" href="mailto:busepelintecim@gmail.com"><svg class="i"><use href="#mail"/></svg> busepelintecim@gmail.com</a>
+  </div></div>
+  <nav><div class="wrap">
+    <a class="brand" href="#top" aria-label="Ana sayfa"><img src="logo-ust.svg" alt=""><span class="nm"><b>Buse Pelin Tecim</b><em>Klinik Psikolog</em></span></a>
+    <button id="bg" aria-label="Menüyü aç">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="#hakkimizda">Hakkımızda</a></li>
+      <li><a href="#alanlar">Çalışma Alanları</a></li>
+      <li><a href="#testler">Testler</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+      <li><a class="btn" href="tel:+905442811799"><svg class="i"><use href="#phone"/></svg> Hemen Ara</a></li>
+    </ul>
+  </div></nav>
+</header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <small>KLİNİK PSİKOLOG</small>
+  <h1>Buse Pelin Tecim</h1>
+  <p>Çocuğunuzu anlamak, onun dünyasına açılan en değerli kapıdır.</p>
+  <div class="row"><a class="btn" href="tel:+905442811799">Hemen Randevu Al</a></div>
+</div></div>
+
+<section id="hakkimizda"><div class="wrap about">
+  <div class="arch" role="img" aria-label="Çocuk psikolojisi illüstrasyonu"></div>
+  <div>
+    <h2>Hakkımızda</h2>
+    <h3>Klinik Psikolog Buse Pelin Tecim</h3>
+    <p>ODTÜ Psikoloji Bölümü ve İstanbul Aydın Üniversitesi Klinik Psikoloji Yüksek Lisans Programı mezunu olarak, bilimsel ve etik ilkeler doğrultusunda psikolojik iyi oluşu destekleyen, güvene dayalı bir yaklaşım benimsiyorum.</p>
+    <p>Her bireyin kendine özgü bir hikâyesi olduğuna ve değişimin, anlaşılmakla başladığına inanıyorum.</p>
+    <div class="row">
+      <a class="btn" href="tel:+905442811799">Randevu Al</a>
+      <button class="btn alt" data-open="about">Daha Fazla Bilgi</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="alanlar"><div class="wrap">
+  <div class="head"><h2>Çalışma Alanları</h2><p class="lead">Kendinizi anlamaya, duygularınızı keşfetmeye ve değişime alan açmaya…</p></div>
+  <div class="grid" id="g1"></div>
+  <div class="center"><a class="btn" href="tel:+905442811799">İletişime Geç</a></div>
+</div></section>
+
+<section id="testler"><div class="wrap">
+  <div class="head"><h2>Testler</h2><p class="lead">Dikkat ve odaklanma güçlüklerinin değerlendirilmesi için test uygulama ve raporlama.</p></div>
+  <div class="grid" id="g2"></div>
+</div></section>
+
+<section id="iletisim"><div class="wrap">
+  <div class="head"><h2>İletişim</h2></div>
+  <div class="contact">
+    <iframe title="Konum haritası" loading="lazy" src="https://maps.google.com/maps?q=%C4%B0%C3%A7meler%20Mah.%20%C3%87a%C4%9Fda%C5%9F%20Sk.%20No%3A%202%2FC%20Vema%20Rezidans%20Tuzla%20%C4%B0stanbul&output=embed"></iframe>
+    <div class="info">
+      <p><svg class="i"><use href="#pin"/></svg><span>İçmeler Mah. Çağdaş Sk. No: 2/C Vema Rezidans C blok İç kapı No: 136 Tuzla / İstanbul</span></p>
+      <p><svg class="i"><use href="#phone"/></svg><a href="tel:+905442811799">0 544 281 17 99</a></p>
+      <p><svg class="i"><use href="#mail"/></svg><a href="mailto:busepelintecim@gmail.com">busepelintecim@gmail.com</a></p>
+            <p><svg class="i"><use href="#clock"/></svg><span>Hafta içi: 10:00 – 18:00<br>Cumartesi: 10:00 – 17:00<br>Randevu ile çalışılmaktadır.</span></p>
+      <div class="row">
+        <a class="btn" href="tel:+905442811799"><svg class="i"><use href="#phone"/></svg> Hemen Ara</a>
+        <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%C4%B0%C3%A7meler%20Mah.%20%C3%87a%C4%9Fda%C5%9F%20Sk.%20No%3A%202%2FC%20Vema%20Rezidans%20Tuzla%20%C4%B0stanbul">Yol Tarifi</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="sss"><div class="wrap">
+  <div class="head"><h2>Sıkça Sorulan Sorular</h2></div>
+  <details><summary>Hangi yaş gruplarıyla çalışıyorsunuz?</summary><p>Çocuklar ve ergenlerle yaşlarına, gelişimsel özelliklerine ve bireysel ihtiyaçlarına uygun psikoterapi çalışmaları yürütüyorum. Ayrıca ebeveyn danışmanlığı hizmeti sunuyor, çocuk, ergen ve yetişkinlere MOXO Dikkat Testi uyguluyorum.</p></details>
+  <details><summary>İlk görüşmede neler yapılır?</summary><p>İlk görüşmede başvuru nedeni, gelişim öyküsü ve mevcut ihtiyaçlar değerlendirilir. Çocuk ve ergenlerle gerçekleştirilen çalışmalarda ebeveynlerden de bilgi alınarak kişiye özgü bir süreç planlanır.</p></details>
+  <details><summary>Çocuğumun psikolojik desteğe ihtiyacı olduğunu nasıl anlayabilirim?</summary><p>Yoğun kaygı, öfke, davranış değişiklikleri, dikkat ve odaklanma güçlükleri, okul ve arkadaş ilişkilerinde yaşanan sorunlar psikolojik değerlendirme gerektirebilir. Bununla birlikte, destek almak için mutlaka bir sorun yaşanması gerekmez.</p></details>
+  <details><summary>MOXO Dikkat Testi nedir ve sonuçları raporlanıyor mu?</summary><p>MOXO Dikkat Testi; dikkat, zamanlama, dürtüsellik ve hiperaktivite performansını değerlendiren bilgisayar tabanlı bir ölçüm aracıdır. Çocuk, ergen ve yetişkinlere uygulanabilir. Test sonuçları raporlanarak danışan veya ebeveynleriyle paylaşılır. Test tek başına tanı koymak için yeterli değildir.</p></details>
+  <details><summary>Terapi süreci ne kadar sürer ve ebeveynler sürece dahil edilir mi?</summary><p>Terapi süresi ve görüşme sıklığı danışanın bireysel ihtiyaçlarına ve belirlenen hedeflere göre şekillenir. Çocuk ve ergenlerle yürütülen çalışmalarda ebeveyn iş birliğine önem verilir. Tüm görüşmeler mesleki etik ilkeler, mahremiyet ve gizlilik esasları doğrultusunda, yasal yükümlülükler gözetilerek yürütülür.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><img src="logo.svg" alt="Buse Pelin Tecim logo"><p style="margin-top:12px;font-size:15px">Klinik Psikolog<br>Buse Pelin Tecim</p></div>
+    <div><h4>Menü</h4><ul><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#alanlar">Çalışma Alanları</a></li><li><a href="#testler">Testler</a></li><li><a href="#sss">Sıkça Sorulan Sorular</a></li></ul></div>
+    <div><h4>İletişim</h4><ul><li><a href="tel:+905442811799">0 544 281 17 99</a></li><li><a href="mailto:busepelintecim@gmail.com">busepelintecim@gmail.com</a></li><li><a target="_blank" rel="noopener" href="https://instagram.com/psk.busepelintecim" style="display:inline-flex;gap:8px;align-items:center"><svg class="i"><use href="#insta"/></svg> @psk.busepelintecim</a></li></ul></div>
+    <div><h4>Adres</h4><p style="font-size:15.5px">İçmeler Mah. Çağdaş Sk. No: 2/C Vema Rezidans C blok İç kapı No: 136 Tuzla / İstanbul</p><p style="margin-top:8px"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%C4%B0%C3%A7meler%20Mah.%20%C3%87a%C4%9Fda%C5%9F%20Sk.%20No%3A%202%2FC%20Vema%20Rezidans%20Tuzla%20%C4%B0stanbul" style="color:var(--rosed);text-decoration:underline">Yol tarifi al</a></p></div>
+  </div>
+  <div class="fb"><span>© 2026 Klinik Psikolog Buse Pelin Tecim. Tüm hakları saklıdır.</span><a href="https://www.busepelintecim.com">www.busepelintecim.com</a></div>
+  <p class="fn">Bu sitedeki içerikler yalnızca bilgilendirme amaçlıdır; psikolojik değerlendirme veya psikoterapi sürecinin yerine geçmez. Son güncelleme: 04.12.2026 · İçerik sorumlusu: Klinik Psikolog Buse Pelin Tecim (<a href="mailto:busepelintecim@gmail.com">busepelintecim@gmail.com</a>)</p>
+</div></footer>
+
+<a class="wa" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın" href="https://wa.me/905442811799?text=Merhaba%2C%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."><svg class="wa-i" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+
+<dialog id="m"><div class="mb"><button class="x" aria-label="Kapat">×</button><div id="mc"></div></div></dialog>
+
+<script>
+const L=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const CTA='<a class="btn" href="tel:+905442811799"><svg class="i"><use href="#phone"/></svg> İletişime Geç</a>';
+const S={
+ergen:{ic:'teen',t:'Ergen Psikoterapisi',s:'Ergenlik döneminde yaşanan duygusal, davranışsal, akademik ve sosyal güçlüklerin ele alındığı, bireysel ihtiyaçlara yönelik psikoterapi süreci.',
+b:['Ergenlik; fiziksel, duygusal, bilişsel ve sosyal açıdan önemli değişimlerin yaşandığı, kimliğin keşfedilmeye başlandığı bir gelişim dönemidir. Bu değişimler aile ilişkileri, arkadaşlıklar, akademik beklentiler, benlik algısı ve duyguların yönetilmesi gibi alanlarda güçlükler getirebilir.','Ergen psikoterapisi, ergenin kendisini güvenle ifade edebileceği, duygularını anlamlandırabileceği ve baş etme becerilerini geliştirebileceği bir alan sunar. Süreç, ergenin gelişimsel özellikleri ve ihtiyaçları doğrultusunda planlanır; gerektiğinde ebeveynlerle iş birliği kurulur.'],
+l:['Kaygı ve stres','Sınav kaygısı','Özgüven ve benlik algısı','Akran ilişkileri ve akran zorbalığı','Aile içi iletişim güçlükleri','Öfke ve duygu düzenleme','Sosyal uyum güçlükleri','Akademik motivasyon sorunları','Kimlik gelişimi','Duygusal ve davranışsal güçlükler'],
+n:'Süreç boyunca ergenin bireyselliğine, mahremiyetine ve psikolojik ihtiyaçlarına saygı gösterilmesi temel önceliktir.'},
+cocuk:{ic:'play',t:'Çocuk ve Oyun Terapisi',s:'Çocukların duygularını ve yaşadıkları güçlükleri oyun aracılığıyla ifade etmelerini destekleyen, gelişimsel ihtiyaçlarına uygun psikoterapi.',
+b:['Oyun, çocukların dünyayı keşfetme, duygularını ifade etme ve deneyimlerini anlamlandırma yollarından biridir. Çocuklar duygularını her zaman sözcüklerle anlatamayabilir; oyun terapisi, çocuğun doğal ifade biçimi olan oyunla kendini ortaya koymasına olanak tanır.','Güvenli ve destekleyici bir ortamda çocuğun duygusal, davranışsal ve sosyal ihtiyaçları ele alınır. Süreç çocuğun yaşına ve gelişim düzeyine göre şekillenir; ebeveyn görüşmeleriyle çocuğun aile ortamındaki gelişimi de desteklenir.'],
+l:['Ayrılık kaygısı','Çocukluk çağı korkuları ve kaygıları','Öfke ve davranışsal güçlükler','Duygu düzenleme güçlükleri','Kardeş kıskançlığı','Okula uyum sorunları','Sosyal ilişki güçlükleri','Özgüven sorunları','Boşanma ve aile içi değişimlere uyum','Kayıp ve yas süreçleri','Dikkat ve dürtü kontrolü güçlükleri'],
+n:'Her çocuğun gelişim yolculuğunun kendine özgü olduğu anlayışıyla, çocuğun bireyselliğine ve gelişim hızına saygı gösterilir.'},
+ebeveyn:{ic:'heart',t:'Ebeveyn Danışmanlığı',s:'Ebeveynlerin çocuklarının ihtiyaçlarını anlamalarına, sağlıklı iletişim kurmalarına ve güçlüklerle baş etmelerine yönelik profesyonel destek.',
+b:['Ebeveynlik, sevgi ve bağlılığın yanı sıra pek çok sorumluluğu, değişimi ve zaman zaman belirsizliği getirir. Ebeveyn danışmanlığı; anne ve babaların çocuklarının davranışlarının altındaki duygusal ihtiyaçları anlamalarını ve destekleyici yaklaşımlar geliştirmelerini amaçlar.','Aile dinamikleri, ebeveyn tutumları, iletişim biçimleri ve çocuğun gelişimsel ihtiyaçları bütüncül bir bakış açısıyla değerlendirilir. Ebeveynlerin kendilerini yargılanmadan ifade edebileceği bir alan oluşturulur.'],
+l:['Olumlu ebeveynlik becerileri','Ebeveyn ve çocuk arasındaki iletişim','Sağlıklı sınır koyma ve kural oluşturma','Öfke nöbetleri ve davranışsal güçlükler','Kardeş kıskançlığı','Uyku, yemek ve tuvalet alışkanlıkları','Teknoloji ve ekran kullanımı','Okula başlama ve uyum süreçleri','Boşanma ve aile içi değişim süreçleri','Ergenlik döneminde ebeveyn olmak','DEHB sürecinde ebeveyn desteği','Ebeveynlik stresi ve tükenmişlik'],
+n:'Amaç kusursuz ebeveynler yetiştirmek değil; çocuklarının ihtiyaçlarını anlayabilen, kendi ihtiyaçlarının da farkında olan ve güvene dayalı ilişkiler kurabilen ebeveynleri desteklemektir.'},
+moxo:{ic:'test',t:'Test Uygulama ve Raporlama – MOXO Dikkat Testi',s:'Çocuk, ergen ve yetişkinlerde dikkat, zamanlama, dürtüsellik ve hiperaktivite performansının MOXO Dikkat Testi ile değerlendirilmesi ve raporlanması.',
+b:['Dikkat ve odaklanma güçlükleri bireyin akademik, sosyal ve mesleki yaşamını etkileyebilir. Bu güçlüklerin değerlendirilmesi, ihtiyaçların anlaşılması açısından önemli bir adımdır.','MOXO Dikkat Testi, dikkat performansını bilgisayar ortamında, görsel ve işitsel çeldiriciler eşliğinde değerlendiren bir ölçüm aracıdır. Uygulama sonrası sonuçlar raporlanır ve danışan veya ebeveynleriyle paylaşılır.'],
+l:['Dikkat','Zamanlama','Dürtüsellik','Hiperaktivite'],
+n:'MOXO, DEHB değerlendirme sürecine destek sağlayan bir araçtır; tek başına tanı koymak amacıyla kullanılmaz. Klinik değerlendirme ve gerekli durumlarda hekim görüşüyle birlikte ele alınır.'}
+};
+const card=k=>`<article class="card"><div class="ico"><svg class="i"><use href="#${S[k].ic}"/></svg></div><h3>${S[k].t.split(' – ')[0]}</h3><p>${S[k].s}</p><button class="btn alt" data-open="${k}">İncele</button></article>`;
+g1.innerHTML=['ergen','cocuk','ebeveyn'].map(card).join('');
+g2.innerHTML=card('moxo');
+S.about={t:'Hakkımızda',b:['Orta Doğu Teknik Üniversitesi (ODTÜ) Psikoloji Bölümü’nden 2022 yılında mezun oldum. İstanbul Aydın Üniversitesi Klinik Psikoloji Yüksek Lisans Programı’nı Eylül 2026’da tamamlayarak Klinik Psikolog unvanını aldım.','Fransız Lape Hastanesi, Yeniden Diriliş Rehabilitasyon Merkezi ve ZeyAs Psikoloji bünyesinde klinik çalışmalar yürüttüm; psikoterapi seanslarının gözlemlenmesi, süpervizyon, çocuklarla görüşmeler, oyun terapisi, ebeveyn görüşmeleri ve dikkat değerlendirme testleri alanlarında deneyim kazandım.','Mesleki yaklaşımımda bilimsel temellere dayanan, etik ilkelere bağlı, empatik ve yargılayıcı olmayan bir anlayışı benimsiyorum. Amacım, danışanlarımın kendilerini güvenle ifade edebilecekleri, duygularını anlamlandırabilecekleri bir alan oluşturmaktır.'],
+x:[['Eğitim',['İstanbul Aydın Üniversitesi – Klinik Psikoloji Yüksek Lisans (2023 – Eylül 2026)','ODTÜ – Psikoloji Lisans (2017 – 2022), Onur Öğrencisi (2021 – 2022)']],
+['Eğitimler ve Sertifikalar',['Oyun Terapisi (2024)','MOXO Dikkat Testi Uygulayıcı Sertifikası (2023)','Bilişsel Davranışçı Terapi – DATEM (2023)','Çift ve Aile Terapisi – Marmara Psikoloji (2022)']],
+['Mesleki Deneyim',['ZeyAs Psikoloji','Fransız Lape Hastanesi','Yeniden Diriliş Rehabilitasyon Merkezi']],
+['Mesleki Çalışma Alanları',['Çocuk psikolojisi','Oyun terapisi','DEHB','MOXO dikkat değerlendirme testi','Ebeveyn danışmanlığı','Çift ve aile danışmanlığı','Bilişsel davranışçı terapi']],
+['Yabancı Dil',['İngilizce – C2 (İleri düzey)','Fransızca – A2 (Temel düzey)']]]};
+const dlg=document.getElementById('m'),mc=document.getElementById('mc');
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-open]');
+  if(o){const d=S[o.dataset.open];
+    mc.innerHTML=`<h2>${d.t}</h2>`+d.b.map(p=>`<p>${p}</p>`).join('')+(d.x?d.x.map(([h,l])=>`<h4>${h}</h4>${L(l)}`).join(''):`<h4>Çalışma alanları</h4>${L(d.l)}<p>${d.n}</p>`)+`<div class="row">${CTA}</div>`;
+    dlg.showModal();}
+  if(e.target===dlg||e.target.closest('.x'))dlg.close();
+});
+// menü
+const mn=document.getElementById('menu');
+bg.onclick=()=>mn.classList.toggle('open');
+mn.onclick=e=>{if(e.target.closest('a'))mn.classList.remove('open')};
+// aşağı kaydırınca üst bilgi çubuğu kapanır, yukarı kaydırınca açılır
+let y=0;const hd=document.getElementById('hd');
+addEventListener('scroll',()=>{const c=scrollY;hd.classList.toggle('down',c>y&&c>80);y=c},{passive:true});
+</script>
+</body>
+</html>
